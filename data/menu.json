@@ -295,35 +295,11 @@
       ]
     },
     {
-      "id": "borda-catupiry",
-      "name": "Borda Recheada de Catupiry",
-      "price": 8.0,
-      "cats": [
-        "pizzas"
-      ]
-    },
-    {
-      "id": "borda-cheddar",
-      "name": "Borda Recheada de Cheddar",
-      "price": 8.0,
-      "cats": [
-        "pizzas"
-      ]
-    },
-    {
       "id": "mussarela-extra",
       "name": "Muçarela Extra na Pizza",
       "price": 5.0,
       "cats": [
         "pizzas",
-        "pizzasdoces"
-      ]
-    },
-    {
-      "id": "borda-chocolate",
-      "name": "Borda Recheada de Chocolate",
-      "price": 8.0,
-      "cats": [
         "pizzasdoces"
       ]
     },
