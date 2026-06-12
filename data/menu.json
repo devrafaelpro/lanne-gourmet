@@ -1,0 +1,2312 @@
+{
+  "restaurant": {
+    "name": "Lanne Gourmet",
+    "tagline": "Sabor que você sente, qualidade que você confia! 👨‍🍳",
+    "phone": "5588997229032",
+    "logo": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/logo.png",
+    "cover": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=80",
+    "deliveryNote": "Taxa de entrega a confirmar",
+    "deliveryFee": 0,
+    "hours": [
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      },
+      {
+        "aberto": true,
+        "de": "00:00",
+        "ate": "23:59"
+      }
+    ]
+  },
+  "theme": {
+    "brand": "#e3342f",
+    "brandDark": "#b91c1c",
+    "brandLight": "#ffc83d",
+    "bg": "#14100a",
+    "surface": "#1f1910",
+    "surface2": "#2a2114",
+    "line": "#3e3220",
+    "line2": "#4e3f28",
+    "text": "#f7f1e6",
+    "heading": "#ffffff"
+  },
+  "categories": [
+    {
+      "id": "trad",
+      "name": "Burgers Tradicionais",
+      "icon": "🍔",
+      "upsell": false
+    },
+    {
+      "id": "smash",
+      "name": "Smash Burgers",
+      "icon": "💥",
+      "upsell": false
+    },
+    {
+      "id": "arte",
+      "name": "Burgers Artesanais",
+      "icon": "👨‍🍳",
+      "upsell": false
+    },
+    {
+      "id": "combos",
+      "name": "Combos",
+      "icon": "🔥",
+      "upsell": false
+    },
+    {
+      "id": "pizzas",
+      "name": "Pizzas Salgadas",
+      "icon": "🍕",
+      "upsell": false
+    },
+    {
+      "id": "pizzasdoces",
+      "name": "Pizzas Doces",
+      "icon": "🍫",
+      "upsell": false
+    },
+    {
+      "id": "sand",
+      "name": "Beirutes & Sanduíches",
+      "icon": "🥪",
+      "upsell": false
+    },
+    {
+      "id": "jantar",
+      "name": "Jantar",
+      "icon": "🍽️",
+      "upsell": false
+    },
+    {
+      "id": "dogao",
+      "name": "Dogão",
+      "icon": "🌭",
+      "upsell": false
+    },
+    {
+      "id": "batatas",
+      "name": "Batata Frita",
+      "icon": "🍟",
+      "upsell": true
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "icon": "🥤",
+      "upsell": true
+    },
+    {
+      "id": "drinks",
+      "name": "Cervejas & Drinks",
+      "icon": "🍺",
+      "upsell": true
+    },
+    {
+      "id": "sucos",
+      "name": "Sucos & Vitaminas",
+      "icon": "🍹",
+      "upsell": true
+    }
+  ],
+  "addons": [
+    {
+      "id": "burger-trad",
+      "name": "Burger Tradicional",
+      "price": 4.0
+    },
+    {
+      "id": "burger-arte",
+      "name": "Burger Artesanal",
+      "price": 6.0
+    },
+    {
+      "id": "coalho",
+      "name": "Queijo Coalho",
+      "price": 3.0
+    },
+    {
+      "id": "mussarela",
+      "name": "Queijo Mussarela",
+      "price": 3.0
+    },
+    {
+      "id": "ovo",
+      "name": "Ovo",
+      "price": 2.0
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "price": 5.0
+    },
+    {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "price": 3.0
+    },
+    {
+      "id": "batata-palha",
+      "name": "Batata Palha",
+      "price": 3.0
+    },
+    {
+      "id": "calabresa",
+      "name": "Calabresa",
+      "price": 5.0
+    },
+    {
+      "id": "cebola-car",
+      "name": "Cebola Caramelizada",
+      "price": 3.0
+    },
+    {
+      "id": "catupiry",
+      "name": "Catupiry",
+      "price": 5.0
+    },
+    {
+      "id": "picles",
+      "name": "Picles",
+      "price": 4.0
+    }
+  ],
+  "products": [
+    {
+      "id": "t1",
+      "category": "trad",
+      "name": "Hambúrguer",
+      "description": "Pão tipo brioche, carne, alface, tomate e molho especial.",
+      "price": 8.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t1.jpg",
+      "featured": false,
+      "ingredients": [
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t2",
+      "category": "trad",
+      "name": "X-Burguer",
+      "description": "Pão tipo brioche, carne, queijo, alface, tomate e molho especial.",
+      "price": 10.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t2.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t3",
+      "category": "trad",
+      "name": "Egg X-Burguer",
+      "description": "Pão tipo brioche, carne, queijo, ovo, alface, tomate e molho especial.",
+      "price": 12.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t3.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Ovo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t4",
+      "category": "trad",
+      "name": "X-Bacon",
+      "description": "Pão tipo brioche, carne, queijo, bacon, alface, tomate e molho especial.",
+      "price": 15.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t4.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t5",
+      "category": "trad",
+      "name": "EGX-Bacon",
+      "description": "Pão tipo brioche, carne, queijo, bacon, ovo, alface, tomate e molho especial.",
+      "price": 16.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t5.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Ovo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t6",
+      "category": "trad",
+      "name": "X-Tudo",
+      "description": "Pão tipo brioche, carne, queijo, ovo, batata palha, presunto, cheddar, alface, tomate, molho especial e refrigerante caçulinha.",
+      "price": 18.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t6.jpg",
+      "featured": true,
+      "ingredients": [
+        "Queijo",
+        "Ovo",
+        "Batata palha",
+        "Presunto",
+        "Cheddar",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t7",
+      "category": "trad",
+      "name": "X-Tudo Duplo",
+      "description": "Pão tipo brioche, duas carnes, queijo, ovo, batata palha, presunto, cheddar, alface, tomate, molho especial e refrigerante caçulinha.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t7.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Ovo",
+        "Batata palha",
+        "Presunto",
+        "Cheddar",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t23",
+      "category": "trad",
+      "name": "X-Calabresa",
+      "description": "Pão tipo brioche, carne, queijo, calabresa, alface, tomate e molho especial.",
+      "price": 15.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t23.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Calabresa",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "s1",
+      "category": "smash",
+      "name": "Smash Burger 1",
+      "description": "Carne artesanal, pão tipo brioche, alface, tomate e molho especial.",
+      "price": 10.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/s1.jpg",
+      "featured": false,
+      "ingredients": [
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "s2",
+      "category": "smash",
+      "name": "Smash Burger 2",
+      "description": "Carne artesanal, pão tipo brioche, queijo, alface, tomate e molho especial.",
+      "price": 12.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/s2.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "s3",
+      "category": "smash",
+      "name": "Smash Burger 3",
+      "description": "Carne artesanal, pão tipo brioche, queijo, abacaxi, alface, tomate e molho especial.",
+      "price": 16.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/s3.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Abacaxi",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "s4",
+      "category": "smash",
+      "name": "Smash Burger 4",
+      "description": "Carne artesanal, pão tipo brioche, queijo, abacaxi, bacon, alface, tomate e molho especial.",
+      "price": 19.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/s4.jpg",
+      "featured": true,
+      "ingredients": [
+        "Queijo",
+        "Abacaxi",
+        "Bacon",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "s5",
+      "category": "smash",
+      "name": "Smash Burger 1 Duplo",
+      "description": "Duas carnes artesanais, pão tipo brioche, alface, tomate e molho especial.",
+      "price": 15.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/s5.jpg",
+      "featured": false,
+      "ingredients": [
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "a8",
+      "category": "arte",
+      "name": "X-Artesanal",
+      "description": "Pão, carne 100g, queijo, cebola caramelizada, tomate, alface e molho especial.",
+      "price": 14.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a8.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Cebola caramelizada",
+        "Tomate",
+        "Alface",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "a9",
+      "category": "arte",
+      "name": "EGX-Artesanal",
+      "description": "Pão, carne 100g, queijo, ovo, tomate, alface, cebola caramelizada e molho.",
+      "price": 16.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a9.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Ovo",
+        "Tomate",
+        "Alface",
+        "Cebola caramelizada"
+      ]
+    },
+    {
+      "id": "a10",
+      "category": "arte",
+      "name": "X-Tudo Artesanal",
+      "description": "Pão, carne 100g, queijo, bacon, ovo, presunto, batata palha, cheddar, salada e molho especial.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a10.jpg",
+      "featured": true,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Ovo",
+        "Presunto",
+        "Batata palha",
+        "Cheddar",
+        "Salada",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "a11",
+      "category": "arte",
+      "name": "X-Tudo Duplo Artesanal",
+      "description": "Pão, 2 carnes 100g, queijo, bacon, ovo, presunto, batata palha, cheddar e molho especial.",
+      "price": 26.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a11.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Ovo",
+        "Presunto",
+        "Batata palha",
+        "Cheddar",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "a12",
+      "category": "arte",
+      "name": "X-Bacon Artesanal",
+      "description": "Pão, carne 100g, bacon, queijo, tomate, alface, cebola caramelizada e molho.",
+      "price": 19.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a12.jpg",
+      "featured": false,
+      "ingredients": [
+        "Bacon",
+        "Queijo",
+        "Tomate",
+        "Alface",
+        "Cebola caramelizada"
+      ]
+    },
+    {
+      "id": "a13",
+      "category": "arte",
+      "name": "EGX Bacon Artesanal",
+      "description": "Pão, carne, queijo, ovo, bacon, salada, molho especial e cebola caramelizada.",
+      "price": 21.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a13.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Ovo",
+        "Bacon",
+        "Salada",
+        "Cebola caramelizada"
+      ]
+    },
+    {
+      "id": "a14",
+      "category": "arte",
+      "name": "Filé Mignon em Tiras",
+      "description": "Pão tipo brioche, queijo, filé mignon, bacon, ovo, alface, tomate e molho especial.",
+      "price": 28.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a14.jpg",
+      "featured": true,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Ovo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "a15",
+      "category": "arte",
+      "name": "Filé de Frango em Tiras",
+      "description": "Pão tipo brioche, queijo, filé de frango, bacon, ovo, alface, tomate e molho especial.",
+      "price": 21.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/a15.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Bacon",
+        "Ovo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t16",
+      "category": "sand",
+      "name": "Beirute de Frango",
+      "description": "Pão sírio, filé de frango, queijo, alface, tomate e molho especial.",
+      "price": 24.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t16.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t17",
+      "category": "sand",
+      "name": "Beirute de Carne",
+      "description": "Pão sírio, filé mignon, queijo, alface, tomate e molho especial.",
+      "price": 26.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t17.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Alface",
+        "Tomate",
+        "Molho especial"
+      ]
+    },
+    {
+      "id": "t18",
+      "category": "sand",
+      "name": "Beirute Light",
+      "description": "Pão sírio, peito de peru defumado, presunto, queijo coalho, alface, tomate e orégano.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t18.jpg",
+      "featured": false,
+      "ingredients": [
+        "Presunto",
+        "Queijo coalho",
+        "Alface",
+        "Tomate",
+        "Orégano"
+      ]
+    },
+    {
+      "id": "t19",
+      "category": "sand",
+      "name": "Baurú",
+      "description": "Misto quente, filé mignon, ovo, batata frita, salada, queijo, presunto, bacon e cebola na chapa.",
+      "price": 32.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t19.jpg",
+      "featured": true,
+      "ingredients": [
+        "Ovo",
+        "Batata frita",
+        "Salada",
+        "Queijo",
+        "Presunto",
+        "Bacon",
+        "Cebola"
+      ]
+    },
+    {
+      "id": "t20",
+      "category": "sand",
+      "name": "Sanduíche Light",
+      "description": "Pão de forma integral, peito de peru defumado, queijo coalho, alface e tomate.",
+      "price": 18.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t20.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo coalho",
+        "Alface",
+        "Tomate"
+      ]
+    },
+    {
+      "id": "t22",
+      "category": "sand",
+      "name": "Misto Quente",
+      "description": "Pão, queijo e presunto na chapa.",
+      "price": 8.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/t22.jpg",
+      "featured": false,
+      "ingredients": [
+        "Queijo",
+        "Presunto"
+      ]
+    },
+    {
+      "id": "k1",
+      "category": "combos",
+      "name": "Combo 1 • Hambúrguer",
+      "description": "Hambúrguer, fritas e refrigerante.",
+      "price": 15.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k1.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k2",
+      "category": "combos",
+      "name": "Combo 2 • X-Burguer",
+      "description": "X-Burguer, fritas e refrigerante.",
+      "price": 16.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k2.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k3",
+      "category": "combos",
+      "name": "Combo 3 • Egg X-Burguer",
+      "description": "Egg X-Burguer, fritas e refrigerante.",
+      "price": 18.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k3.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k4",
+      "category": "combos",
+      "name": "Combo 4 • X-Bacon",
+      "description": "X-Bacon, fritas e refrigerante.",
+      "price": 23.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k4.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k5",
+      "category": "combos",
+      "name": "Combo 5 • EGX-Bacon",
+      "description": "EGX-Bacon, fritas e refrigerante.",
+      "price": 24.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k5.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k6",
+      "category": "combos",
+      "name": "Combo 6 • X-Tudo",
+      "description": "X-Tudo, fritas e refrigerante.",
+      "price": 26.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k6.jpg",
+      "featured": true,
+      "ingredients": []
+    },
+    {
+      "id": "k7",
+      "category": "combos",
+      "name": "Combo 7 • X-Tudo Duplo",
+      "description": "X-Tudo Duplo, fritas e refrigerante.",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k7.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k8",
+      "category": "combos",
+      "name": "Combo 8 • X-Artesanal",
+      "description": "X-Artesanal, fritas e refrigerante.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k8.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k9",
+      "category": "combos",
+      "name": "Combo 9 • EGX-Artesanal",
+      "description": "EGX-Artesanal, fritas e refrigerante.",
+      "price": 24.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k9.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k10",
+      "category": "combos",
+      "name": "Combo 10 • X-Tudo Artesanal",
+      "description": "X-Tudo Artesanal, fritas e refrigerante.",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k10.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k11",
+      "category": "combos",
+      "name": "Combo 11 • X-Tudo Duplo Artesanal",
+      "description": "X-Tudo Duplo Artesanal, fritas e refrigerante.",
+      "price": 34.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k11.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k12",
+      "category": "combos",
+      "name": "Combo 12 • X-Bacon Artesanal",
+      "description": "X-Bacon Artesanal, fritas e refrigerante.",
+      "price": 27.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k12.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k13",
+      "category": "combos",
+      "name": "Combo 13 • EGX-Bacon Artesanal",
+      "description": "EGX-Bacon Artesanal, fritas e refrigerante.",
+      "price": 29.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k13.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k14",
+      "category": "combos",
+      "name": "Combo 14 • Filé Mignon",
+      "description": "Filé mignon, fritas e refrigerante.",
+      "price": 36.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k14.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "k15",
+      "category": "combos",
+      "name": "Combo 15 • Filé de Frango",
+      "description": "Filé de frango, fritas e refrigerante.",
+      "price": 29.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/k15.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "promo-pizza",
+      "category": "combos",
+      "name": "Promoção: Pizza Grande + Refri 1L",
+      "description": "Pizza de 10 fatias (todos os sabores, exceto carne de sol) + Delrio ou Antártica 1L. Válida para delivery.",
+      "price": 39.99,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": true,
+      "ingredients": []
+    },
+    {
+      "id": "pz1",
+      "category": "pizzas",
+      "name": "Pizza Alho e Óleo — Pequena",
+      "description": "Molho, mussarela, alho e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho e orégano"
+      ]
+    },
+    {
+      "id": "pz2",
+      "category": "pizzas",
+      "name": "Pizza Alho e Óleo — Média",
+      "description": "Molho, mussarela, alho e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho e orégano"
+      ]
+    },
+    {
+      "id": "pz3",
+      "category": "pizzas",
+      "name": "Pizza Alho e Óleo — Grande",
+      "description": "Molho, mussarela, alho e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho e orégano"
+      ]
+    },
+    {
+      "id": "pz4",
+      "category": "pizzas",
+      "name": "Pizza Bacon — Pequena",
+      "description": "Molho, mussarela, bacon e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Bacon e orégano"
+      ]
+    },
+    {
+      "id": "pz5",
+      "category": "pizzas",
+      "name": "Pizza Bacon — Média",
+      "description": "Molho, mussarela, bacon e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Bacon e orégano"
+      ]
+    },
+    {
+      "id": "pz6",
+      "category": "pizzas",
+      "name": "Pizza Bacon — Grande",
+      "description": "Molho, mussarela, bacon e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Bacon e orégano"
+      ]
+    },
+    {
+      "id": "pz7",
+      "category": "pizzas",
+      "name": "Pizza Calabresa — Pequena",
+      "description": "Molho, mussarela, calabresa, cebola e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Calabresa",
+        "Cebola e orégano"
+      ]
+    },
+    {
+      "id": "pz8",
+      "category": "pizzas",
+      "name": "Pizza Calabresa — Média",
+      "description": "Molho, mussarela, calabresa, cebola e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Calabresa",
+        "Cebola e orégano"
+      ]
+    },
+    {
+      "id": "pz9",
+      "category": "pizzas",
+      "name": "Pizza Calabresa — Grande",
+      "description": "Molho, mussarela, calabresa, cebola e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": true,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Calabresa",
+        "Cebola e orégano"
+      ]
+    },
+    {
+      "id": "pz10",
+      "category": "pizzas",
+      "name": "Pizza Champignon — Pequena",
+      "description": "Molho, mussarela, champignon e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz11",
+      "category": "pizzas",
+      "name": "Pizza Champignon — Média",
+      "description": "Molho, mussarela, champignon e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz12",
+      "category": "pizzas",
+      "name": "Pizza Champignon — Grande",
+      "description": "Molho, mussarela, champignon e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz13",
+      "category": "pizzas",
+      "name": "Pizza Frango — Pequena",
+      "description": "Molho, mussarela, frango e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango e orégano"
+      ]
+    },
+    {
+      "id": "pz14",
+      "category": "pizzas",
+      "name": "Pizza Frango — Média",
+      "description": "Molho, mussarela, frango e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango e orégano"
+      ]
+    },
+    {
+      "id": "pz15",
+      "category": "pizzas",
+      "name": "Pizza Frango — Grande",
+      "description": "Molho, mussarela, frango e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango e orégano"
+      ]
+    },
+    {
+      "id": "pz16",
+      "category": "pizzas",
+      "name": "Pizza Frango com Catupiry — Pequena",
+      "description": "Molho, mussarela, frango, catupiry e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz17",
+      "category": "pizzas",
+      "name": "Pizza Frango com Catupiry — Média",
+      "description": "Molho, mussarela, frango, catupiry e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz18",
+      "category": "pizzas",
+      "name": "Pizza Frango com Catupiry — Grande",
+      "description": "Molho, mussarela, frango, catupiry e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Frango",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz19",
+      "category": "pizzas",
+      "name": "Pizza Lanne Gourmet — Pequena",
+      "description": "Molho, mussarela, alho, champignon e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz20",
+      "category": "pizzas",
+      "name": "Pizza Lanne Gourmet — Média",
+      "description": "Molho, mussarela, alho, champignon e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz21",
+      "category": "pizzas",
+      "name": "Pizza Lanne Gourmet — Grande",
+      "description": "Molho, mussarela, alho, champignon e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Alho",
+        "Champignon e orégano"
+      ]
+    },
+    {
+      "id": "pz22",
+      "category": "pizzas",
+      "name": "Pizza Mussarela — Pequena",
+      "description": "Molho, mussarela e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela e orégano"
+      ]
+    },
+    {
+      "id": "pz23",
+      "category": "pizzas",
+      "name": "Pizza Mussarela — Média",
+      "description": "Molho, mussarela e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela e orégano"
+      ]
+    },
+    {
+      "id": "pz24",
+      "category": "pizzas",
+      "name": "Pizza Mussarela — Grande",
+      "description": "Molho, mussarela e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela e orégano"
+      ]
+    },
+    {
+      "id": "pz25",
+      "category": "pizzas",
+      "name": "Pizza Margherita — Pequena",
+      "description": "Molho, mussarela, tomate, manjericão e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Manjericão e orégano"
+      ]
+    },
+    {
+      "id": "pz26",
+      "category": "pizzas",
+      "name": "Pizza Margherita — Média",
+      "description": "Molho, mussarela, tomate, manjericão e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Manjericão e orégano"
+      ]
+    },
+    {
+      "id": "pz27",
+      "category": "pizzas",
+      "name": "Pizza Margherita — Grande",
+      "description": "Molho, mussarela, tomate, manjericão e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Manjericão e orégano"
+      ]
+    },
+    {
+      "id": "pz28",
+      "category": "pizzas",
+      "name": "Pizza Portuguesa — Pequena",
+      "description": "Molho, mussarela, tomate, bacon, ovo, cebola, pimentão, presunto, calabresa e azeitona fatiada. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Bacon",
+        "Ovo",
+        "Cebola",
+        "Pimentão",
+        "Presunto",
+        "Calabresa e azeitona fatiada"
+      ]
+    },
+    {
+      "id": "pz29",
+      "category": "pizzas",
+      "name": "Pizza Portuguesa — Média",
+      "description": "Molho, mussarela, tomate, bacon, ovo, cebola, pimentão, presunto, calabresa e azeitona fatiada. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Bacon",
+        "Ovo",
+        "Cebola",
+        "Pimentão",
+        "Presunto",
+        "Calabresa e azeitona fatiada"
+      ]
+    },
+    {
+      "id": "pz30",
+      "category": "pizzas",
+      "name": "Pizza Portuguesa — Grande",
+      "description": "Molho, mussarela, tomate, bacon, ovo, cebola, pimentão, presunto, calabresa e azeitona fatiada. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Tomate",
+        "Bacon",
+        "Ovo",
+        "Cebola",
+        "Pimentão",
+        "Presunto",
+        "Calabresa e azeitona fatiada"
+      ]
+    },
+    {
+      "id": "pz31",
+      "category": "pizzas",
+      "name": "Pizza Presunto — Pequena",
+      "description": "Molho, mussarela, presunto e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Presunto e orégano"
+      ]
+    },
+    {
+      "id": "pz32",
+      "category": "pizzas",
+      "name": "Pizza Presunto — Média",
+      "description": "Molho, mussarela, presunto e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Presunto e orégano"
+      ]
+    },
+    {
+      "id": "pz33",
+      "category": "pizzas",
+      "name": "Pizza Presunto — Grande",
+      "description": "Molho, mussarela, presunto e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Presunto e orégano"
+      ]
+    },
+    {
+      "id": "pz34",
+      "category": "pizzas",
+      "name": "Pizza Quatro Queijos — Pequena",
+      "description": "Molho, mussarela, gorgonzola, coalho, catupiry e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Gorgonzola",
+        "Coalho",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz35",
+      "category": "pizzas",
+      "name": "Pizza Quatro Queijos — Média",
+      "description": "Molho, mussarela, gorgonzola, coalho, catupiry e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Gorgonzola",
+        "Coalho",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz36",
+      "category": "pizzas",
+      "name": "Pizza Quatro Queijos — Grande",
+      "description": "Molho, mussarela, gorgonzola, coalho, catupiry e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Gorgonzola",
+        "Coalho",
+        "Catupiry e orégano"
+      ]
+    },
+    {
+      "id": "pz37",
+      "category": "pizzas",
+      "name": "Pizza Tropical — Pequena",
+      "description": "Molho, mussarela, peito de peru defumado, abacaxi e orégano. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Peito de peru defumado",
+        "Abacaxi e orégano"
+      ]
+    },
+    {
+      "id": "pz38",
+      "category": "pizzas",
+      "name": "Pizza Tropical — Média",
+      "description": "Molho, mussarela, peito de peru defumado, abacaxi e orégano. Média (8 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Peito de peru defumado",
+        "Abacaxi e orégano"
+      ]
+    },
+    {
+      "id": "pz39",
+      "category": "pizzas",
+      "name": "Pizza Tropical — Grande",
+      "description": "Molho, mussarela, peito de peru defumado, abacaxi e orégano. Grande (10 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Peito de peru defumado",
+        "Abacaxi e orégano"
+      ]
+    },
+    {
+      "id": "pz40",
+      "category": "pizzas",
+      "name": "Pizza Carne de Sol com Catupiry — Pequena",
+      "description": "Molho, mussarela, carne de sol, catupiry e orégano. Pequena (6 fatias).",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Carne de sol",
+        "Catupiry",
+        "Orégano"
+      ]
+    },
+    {
+      "id": "pz41",
+      "category": "pizzas",
+      "name": "Pizza Carne de Sol com Catupiry — Média",
+      "description": "Molho, mussarela, carne de sol, catupiry e orégano. Média (8 fatias).",
+      "price": 40.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Carne de sol",
+        "Catupiry",
+        "Orégano"
+      ]
+    },
+    {
+      "id": "pz42",
+      "category": "pizzas",
+      "name": "Pizza Carne de Sol com Catupiry — Grande",
+      "description": "Molho, mussarela, carne de sol, catupiry e orégano. Grande (10 fatias).",
+      "price": 50.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-salg.jpg",
+      "featured": false,
+      "ingredients": [
+        "Molho",
+        "Mussarela",
+        "Carne de sol",
+        "Catupiry",
+        "Orégano"
+      ]
+    },
+    {
+      "id": "pd1",
+      "category": "pizzasdoces",
+      "name": "Pizza Doce de Leite — Pequena",
+      "description": "Mussarela com doce de leite. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd2",
+      "category": "pizzasdoces",
+      "name": "Pizza Doce de Leite — Média",
+      "description": "Mussarela com doce de leite. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd3",
+      "category": "pizzasdoces",
+      "name": "Pizza Doce de Leite — Grande",
+      "description": "Mussarela com doce de leite. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd4",
+      "category": "pizzasdoces",
+      "name": "Pizza Romeu e Julieta — Pequena",
+      "description": "Mussarela, goiabada e catupiry. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd5",
+      "category": "pizzasdoces",
+      "name": "Pizza Romeu e Julieta — Média",
+      "description": "Mussarela, goiabada e catupiry. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd6",
+      "category": "pizzasdoces",
+      "name": "Pizza Romeu e Julieta — Grande",
+      "description": "Mussarela, goiabada e catupiry. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd7",
+      "category": "pizzasdoces",
+      "name": "Pizza Banana — Pequena",
+      "description": "Mussarela, banana e canela. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd8",
+      "category": "pizzasdoces",
+      "name": "Pizza Banana — Média",
+      "description": "Mussarela, banana e canela. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd9",
+      "category": "pizzasdoces",
+      "name": "Pizza Banana — Grande",
+      "description": "Mussarela, banana e canela. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd10",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate — Pequena",
+      "description": "Mussarela e chocolate. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd11",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate — Média",
+      "description": "Mussarela e chocolate. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd12",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate — Grande",
+      "description": "Mussarela e chocolate. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd13",
+      "category": "pizzasdoces",
+      "name": "Pizza Abacaxi — Pequena",
+      "description": "Mussarela e abacaxi. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd14",
+      "category": "pizzasdoces",
+      "name": "Pizza Abacaxi — Média",
+      "description": "Mussarela e abacaxi. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd15",
+      "category": "pizzasdoces",
+      "name": "Pizza Abacaxi — Grande",
+      "description": "Mussarela e abacaxi. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd16",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate com M&M — Pequena",
+      "description": "Mussarela, chocolate, m&m e granulado colorido. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-mm.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd17",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate com M&M — Média",
+      "description": "Mussarela, chocolate, m&m e granulado colorido. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-mm.jpg",
+      "featured": true,
+      "ingredients": []
+    },
+    {
+      "id": "pd18",
+      "category": "pizzasdoces",
+      "name": "Pizza Chocolate com M&M — Grande",
+      "description": "Mussarela, chocolate, m&m e granulado colorido. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-mm.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd19",
+      "category": "pizzasdoces",
+      "name": "Pizza Prestígio — Pequena",
+      "description": "Mussarela, chocolate e coco ralado. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd20",
+      "category": "pizzasdoces",
+      "name": "Pizza Prestígio — Média",
+      "description": "Mussarela, chocolate e coco ralado. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd21",
+      "category": "pizzasdoces",
+      "name": "Pizza Prestígio — Grande",
+      "description": "Mussarela, chocolate e coco ralado. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-prest.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd22",
+      "category": "pizzasdoces",
+      "name": "Pizza Crocante — Pequena",
+      "description": "Mussarela, chocolate e amendoim. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd23",
+      "category": "pizzasdoces",
+      "name": "Pizza Crocante — Média",
+      "description": "Mussarela, chocolate e amendoim. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd24",
+      "category": "pizzasdoces",
+      "name": "Pizza Crocante — Grande",
+      "description": "Mussarela, chocolate e amendoim. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd25",
+      "category": "pizzasdoces",
+      "name": "Pizza Brigadeiro — Pequena",
+      "description": "Mussarela, chocolate e granulado. Pequena (6 fatias).",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd26",
+      "category": "pizzasdoces",
+      "name": "Pizza Brigadeiro — Média",
+      "description": "Mussarela, chocolate e granulado. Média (8 fatias).",
+      "price": 35.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "pd27",
+      "category": "pizzasdoces",
+      "name": "Pizza Brigadeiro — Grande",
+      "description": "Mussarela, chocolate e granulado. Grande (10 fatias).",
+      "price": 45.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/pz-choc.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt1",
+      "category": "jantar",
+      "name": "Frango Acebolado",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 20.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-frango.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt2",
+      "category": "jantar",
+      "name": "Frango à Milanesa",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 20.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-frango.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt3",
+      "category": "jantar",
+      "name": "Frango à Parmegiana",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-frango.jpg",
+      "featured": true,
+      "ingredients": []
+    },
+    {
+      "id": "jt4",
+      "category": "jantar",
+      "name": "Frango à Campanha",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-frango.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt5",
+      "category": "jantar",
+      "name": "Bife a Cavalo",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-bife.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt6",
+      "category": "jantar",
+      "name": "Bife Acebolado",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-bife.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt7",
+      "category": "jantar",
+      "name": "Bisteca Suína",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 20.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-bife.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt8",
+      "category": "jantar",
+      "name": "Espaguete à Bolonhesa",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 20.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-espag.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt9",
+      "category": "jantar",
+      "name": "Churrasquinho à Campanha",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 22.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-churr.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "jt10",
+      "category": "jantar",
+      "name": "Linguiça à Campanha",
+      "description": "Prato feito com carinho. Acompanha: arroz à grega ou branco, baião, batata frita, salada, farofa e vinagrete.",
+      "price": 20.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/jt-churr.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dog1",
+      "category": "dogao",
+      "name": "Cachorro Quente",
+      "description": "Pão prensado, duas salsichas, molho vermelho, tomate, cebola, azeitona, calabresa, passas, batata palha, queijo ralado, ervilha, milho, ketchup, maionese branca e maionese temperada.",
+      "price": 10.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/dogao.jpg",
+      "featured": true,
+      "ingredients": [
+        "Molho vermelho",
+        "Tomate",
+        "Cebola",
+        "Azeitona",
+        "Calabresa",
+        "Passas",
+        "Batata palha",
+        "Queijo ralado",
+        "Ervilha",
+        "Milho",
+        "Ketchup",
+        "Maionese branca",
+        "Maionese temperada"
+      ]
+    },
+    {
+      "id": "bf1",
+      "category": "batatas",
+      "name": "Batata Frita Média Simples",
+      "description": "Porção média da nossa batata crocante.",
+      "price": 16.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/batata.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bf2",
+      "category": "batatas",
+      "name": "Batata Frita Grande Simples",
+      "description": "Porção grande da nossa batata crocante.",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/batata.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bf3",
+      "category": "batatas",
+      "name": "Batata Média Especial",
+      "description": "Porção média com cheddar, calabresa e bacon.",
+      "price": 25.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/bat-esp.jpg",
+      "featured": true,
+      "ingredients": []
+    },
+    {
+      "id": "bf4",
+      "category": "batatas",
+      "name": "Batata Grande Especial",
+      "description": "Porção grande com cheddar, calabresa e bacon.",
+      "price": 30.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/bat-esp.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb1",
+      "category": "bebidas",
+      "name": "Coca-Cola Pequena (vidro)",
+      "description": "Bem gelado(a).",
+      "price": 4.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-lata.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb2",
+      "category": "bebidas",
+      "name": "Coca-Cola KS (vidro)",
+      "description": "Bem gelado(a).",
+      "price": 5.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-lata.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb3",
+      "category": "bebidas",
+      "name": "Coca-Cola Lata",
+      "description": "Bem gelado(a).",
+      "price": 6.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-lata.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb4",
+      "category": "bebidas",
+      "name": "Coca-Cola 1 Litro",
+      "description": "Bem gelado(a).",
+      "price": 10.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-2l.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb5",
+      "category": "bebidas",
+      "name": "Coca-Cola 1,5 Litro",
+      "description": "Bem gelado(a).",
+      "price": 14.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-2l.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb6",
+      "category": "bebidas",
+      "name": "Coca-Cola 600ml",
+      "description": "Bem gelado(a).",
+      "price": 8.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/coca-600.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb7",
+      "category": "bebidas",
+      "name": "Del-Rio Caçulinha",
+      "description": "Bem gelado(a).",
+      "price": 3.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/delrio.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb8",
+      "category": "bebidas",
+      "name": "Del-Rio Litro",
+      "description": "Bem gelado(a).",
+      "price": 8.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/delrio.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb9",
+      "category": "bebidas",
+      "name": "Água com Gás 500ml",
+      "description": "Bem gelado(a).",
+      "price": 4.0,
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb10",
+      "category": "bebidas",
+      "name": "Água sem Gás 500ml",
+      "description": "Bem gelado(a).",
+      "price": 3.0,
+      "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb11",
+      "category": "bebidas",
+      "name": "Monster 269ml",
+      "description": "Bem gelado(a).",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "bb12",
+      "category": "bebidas",
+      "name": "Monster 473ml",
+      "description": "Bem gelado(a).",
+      "price": 15.0,
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr1",
+      "category": "drinks",
+      "name": "Cerveja 300ml",
+      "description": "Pra acompanhar o lanche.",
+      "price": 5.0,
+      "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr2",
+      "category": "drinks",
+      "name": "Heineken 330ml",
+      "description": "Pra acompanhar o lanche.",
+      "price": 10.0,
+      "image": "https://raw.githubusercontent.com/devrafaelpro/lanne-gourmet/main/public/produtos/heineken.jpg",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr3",
+      "category": "drinks",
+      "name": "Spaten 355ml",
+      "description": "Pra acompanhar o lanche.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr4",
+      "category": "drinks",
+      "name": "Whisky (dose)",
+      "description": "Pra acompanhar o lanche.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr5",
+      "category": "drinks",
+      "name": "Caipivodka",
+      "description": "Pra acompanhar o lanche.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr6",
+      "category": "drinks",
+      "name": "Caipirinha",
+      "description": "Pra acompanhar o lanche.",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr7",
+      "category": "drinks",
+      "name": "Caipifrutas",
+      "description": "Pra acompanhar o lanche.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr8",
+      "category": "drinks",
+      "name": "Rum",
+      "description": "Pra acompanhar o lanche.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr9",
+      "category": "drinks",
+      "name": "Campari",
+      "description": "Pra acompanhar o lanche.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr10",
+      "category": "drinks",
+      "name": "Martini",
+      "description": "Pra acompanhar o lanche.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr11",
+      "category": "drinks",
+      "name": "Ypióca",
+      "description": "Pra acompanhar o lanche.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "dr12",
+      "category": "drinks",
+      "name": "Vodka",
+      "description": "Pra acompanhar o lanche.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt1",
+      "category": "sucos",
+      "name": "Vitamina de Abacaxi",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt2",
+      "category": "sucos",
+      "name": "Vitamina de Abacaxi com Hortelã",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt3",
+      "category": "sucos",
+      "name": "Vitamina de Acerola",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt4",
+      "category": "sucos",
+      "name": "Vitamina de Goiaba",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt5",
+      "category": "sucos",
+      "name": "Vitamina de Manga",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt6",
+      "category": "sucos",
+      "name": "Vitamina de Graviola",
+      "description": "Feita na hora, cremosa.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt7",
+      "category": "sucos",
+      "name": "Vitamina de Maracujá",
+      "description": "Feita na hora, cremosa.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt8",
+      "category": "sucos",
+      "name": "Vitamina de Limonada Suíça",
+      "description": "Feita na hora, cremosa.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt9",
+      "category": "sucos",
+      "name": "Vitamina de Laranja",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt10",
+      "category": "sucos",
+      "name": "Vitamina de Morango",
+      "description": "Feita na hora, cremosa.",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "vt11",
+      "category": "sucos",
+      "name": "Vitamina de Caju",
+      "description": "Feita na hora, cremosa.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc1",
+      "category": "sucos",
+      "name": "Suco de Abacaxi",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc2",
+      "category": "sucos",
+      "name": "Suco de Abacaxi com Hortelã",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc3",
+      "category": "sucos",
+      "name": "Suco de Acerola",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc4",
+      "category": "sucos",
+      "name": "Suco de Goiaba",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc5",
+      "category": "sucos",
+      "name": "Suco de Manga",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc6",
+      "category": "sucos",
+      "name": "Suco de Graviola",
+      "description": "Natural, feito na hora.",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc7",
+      "category": "sucos",
+      "name": "Suco de Maracujá",
+      "description": "Natural, feito na hora.",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc8",
+      "category": "sucos",
+      "name": "Suco de Limonada Suíça",
+      "description": "Natural, feito na hora.",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc9",
+      "category": "sucos",
+      "name": "Suco de Laranja",
+      "description": "Natural, feito na hora.",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    },
+    {
+      "id": "sc10",
+      "category": "sucos",
+      "name": "Suco de Morango",
+      "description": "Natural, feito na hora.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+      "featured": false,
+      "ingredients": []
+    }
+  ]
+}
